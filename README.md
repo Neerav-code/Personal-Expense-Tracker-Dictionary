@@ -84,7 +84,7 @@ All three members contributed equally to the development of the project, with ea
 ```text
 Personal-Expense-Tracker/
 │
-├── expense_tracker.py    # Main Python application
+├── python personal_expense.py   # Main Python application
 ├── expenses.json         # Expense data (generated automatically)
 └── README.md             # Project documentation
 ```
@@ -113,7 +113,7 @@ cd Personal-Expense-Tracker
 **3. Run the application**
 
 ```bash
-python expense_tracker.py
+python personal_expense.py
 ```
 
 **4. Start managing expenses**
